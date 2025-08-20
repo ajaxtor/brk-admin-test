@@ -1,0 +1,163 @@
+/* Framework-Agnostic Design System Tokens */
+/* Can be used with React, Angular, Vue, Vanilla JS, etc. */
+
+:root {
+  /* Color Palette - HSL Format for better manipulation */
+  --re-primary: 217 91% 60%;
+  --re-primary-foreground: 0 0% 98%;
+  --re-primary-hover: 217 91% 55%;
+  --re-primary-active: 217 91% 50%;
+  
+  --re-secondary: 210 40% 98%;
+  --re-secondary-foreground: 222.2 84% 4.9%;
+  --re-secondary-hover: 210 40% 96%;
+  
+  --re-accent: 210 40% 96%;
+  --re-accent-foreground: 222.2 47.4% 11.2%;
+  --re-accent-hover: 210 40% 94%;
+  
+  --re-muted: 210 40% 96%;
+  --re-muted-foreground: 215.4 16.3% 46.9%;
+  
+  --re-background: 0 0% 100%;
+  --re-foreground: 222.2 84% 4.9%;
+  
+  --re-card: 0 0% 100%;
+  --re-card-foreground: 222.2 84% 4.9%;
+  
+  --re-border: 214.3 31.8% 91.4%;
+  --re-input: 214.3 31.8% 91.4%;
+  --re-ring: 217 91% 60%;
+  
+  /* Status Colors */
+  --re-success: 142 76% 36%;
+  --re-success-foreground: 0 0% 98%;
+  --re-warning: 45 93% 47%;
+  --re-warning-foreground: 0 0% 98%;
+  --re-error: 0 84% 60%;
+  --re-error-foreground: 0 0% 98%;
+  --re-info: 204 94% 94%;
+  --re-info-foreground: 204 80% 16%;
+  
+  /* Extended Colors */
+  --re-emerald: 160 84% 39%;
+  --re-emerald-foreground: 0 0% 98%;
+  --re-rose: 0 84% 60%;
+  --re-rose-foreground: 0 0% 98%;
+  --re-blue: 217 91% 60%;
+  --re-blue-foreground: 0 0% 98%;
+  --re-orange: 25 95% 53%;
+  --re-orange-foreground: 0 0% 98%;
+  --re-purple: 262 83% 58%;
+  --re-purple-foreground: 0 0% 98%;
+  
+  /* Gradients */
+  --re-gradient-primary: linear-gradient(135deg, hsl(var(--re-primary)), hsl(var(--re-blue)));
+  --re-gradient-card: linear-gradient(135deg, hsl(var(--re-card)), hsl(var(--re-accent)));
+  --re-gradient-success: linear-gradient(135deg, hsl(var(--re-success)), hsl(var(--re-emerald)));
+  --re-gradient-warning: linear-gradient(135deg, hsl(var(--re-warning)), hsl(var(--re-orange)));
+  
+  /* Shadows */
+  --re-shadow-sm: 0 1px 2px 0 hsl(var(--re-foreground) / 0.05);
+  --re-shadow-md: 0 4px 6px -1px hsl(var(--re-foreground) / 0.1), 0 2px 4px -2px hsl(var(--re-foreground) / 0.1);
+  --re-shadow-lg: 0 10px 15px -3px hsl(var(--re-foreground) / 0.1), 0 4px 6px -4px hsl(var(--re-foreground) / 0.1);
+  --re-shadow-xl: 0 20px 25px -5px hsl(var(--re-foreground) / 0.1), 0 8px 10px -6px hsl(var(--re-foreground) / 0.1);
+  --re-shadow-colored: 0 10px 30px -10px hsl(var(--re-primary) / 0.3);
+  --re-shadow-glow: 0 0 40px hsl(var(--re-primary) / 0.4);
+  
+  /* Typography */
+  --re-font-family-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --re-font-family-mono: "Fira Code", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+  
+  /* Font Sizes */
+  --re-text-xs: 0.75rem; /* 12px */
+  --re-text-sm: 0.875rem; /* 14px */
+  --re-text-base: 1rem; /* 16px */
+  --re-text-lg: 1.125rem; /* 18px */
+  --re-text-xl: 1.25rem; /* 20px */
+  --re-text-2xl: 1.5rem; /* 24px */
+  --re-text-3xl: 1.875rem; /* 30px */
+  --re-text-4xl: 2.25rem; /* 36px */
+  
+  /* Font Weights */
+  --re-font-light: 300;
+  --re-font-normal: 400;
+  --re-font-medium: 500;
+  --re-font-semibold: 600;
+  --re-font-bold: 700;
+  
+  /* Spacing Scale */
+  --re-space-1: 0.25rem; /* 4px */
+  --re-space-2: 0.5rem; /* 8px */
+  --re-space-3: 0.75rem; /* 12px */
+  --re-space-4: 1rem; /* 16px */
+  --re-space-5: 1.25rem; /* 20px */
+  --re-space-6: 1.5rem; /* 24px */
+  --re-space-8: 2rem; /* 32px */
+  --re-space-10: 2.5rem; /* 40px */
+  --re-space-12: 3rem; /* 48px */
+  --re-space-16: 4rem; /* 64px */
+  --re-space-20: 5rem; /* 80px */
+  --re-space-24: 6rem; /* 96px */
+  
+  /* Border Radius */
+  --re-radius-none: 0;
+  --re-radius-sm: 0.125rem; /* 2px */
+  --re-radius-md: 0.375rem; /* 6px */
+  --re-radius-lg: 0.5rem; /* 8px */
+  --re-radius-xl: 0.75rem; /* 12px */
+  --re-radius-2xl: 1rem; /* 16px */
+  --re-radius-full: 9999px;
+  
+  /* Transitions */
+  --re-transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --re-transition-smooth: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --re-transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* Z-Index Scale */
+  --re-z-dropdown: 1000;
+  --re-z-sticky: 1020;
+  --re-z-fixed: 1030;
+  --re-z-modal-backdrop: 1040;
+  --re-z-modal: 1050;
+  --re-z-popover: 1060;
+  --re-z-tooltip: 1070;
+  --re-z-toast: 1080;
+}
+
+/* Dark Mode Tokens */
+[data-theme="dark"] {
+  --re-primary: 217 91% 60%;
+  --re-primary-foreground: 222.2 84% 4.9%;
+  --re-primary-hover: 217 91% 65%;
+  
+  --re-secondary: 217.2 32.6% 17.5%;
+  --re-secondary-foreground: 210 40% 98%;
+  --re-secondary-hover: 217.2 32.6% 20%;
+  
+  --re-accent: 217.2 32.6% 17.5%;
+  --re-accent-foreground: 210 40% 98%;
+  --re-accent-hover: 217.2 32.6% 20%;
+  
+  --re-muted: 217.2 32.6% 17.5%;
+  --re-muted-foreground: 215 20.2% 65.1%;
+  
+  --re-background: 222.2 84% 4.9%;
+  --re-foreground: 210 40% 98%;
+  
+  --re-card: 222.2 84% 4.9%;
+  --re-card-foreground: 210 40% 98%;
+  
+  --re-border: 217.2 32.6% 17.5%;
+  --re-input: 217.2 32.6% 17.5%;
+  --re-ring: 217 91% 60%;
+}
+
+/* Breakpoints for responsive design */
+:root {
+  --re-breakpoint-sm: 640px;
+  --re-breakpoint-md: 768px;
+  --re-breakpoint-lg: 1024px;
+  --re-breakpoint-xl: 1280px;
+  --re-breakpoint-2xl: 1536px;
+}

@@ -1,0 +1,352 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+/* Modern Real Estate Admin Dashboard Design System */
+
+@layer base {
+  :root {
+    /* === Core Brand Colors === */
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    
+    /* === Primary Brand Colors === */
+    --primary: 221 83% 53%;           /* Modern Blue #2563eb */
+    --primary-foreground: 0 0% 98%;
+    --primary-light: 221 83% 65%;     /* Light Blue #3b82f6 */
+    --primary-dark: 221 83% 45%;      /* Dark Blue #1d4ed8 */
+    
+    /* === Secondary Colors === */
+    --secondary: 210 40% 95%;         /* Light Gray #f1f5f9 */
+    --secondary-foreground: 222 12% 11%;
+    
+    /* === Accent Colors === */
+    --accent: 142 76% 36%;            /* Success Green #16a34a */
+    --accent-foreground: 0 0% 98%;
+    --accent-light: 142 76% 45%;      /* Light Green #22c55e */
+    
+    /* === Surface Colors === */
+    --card: 0 0% 100%;                /* Pure White */
+    --card-foreground: 240 10% 3.9%;
+    --card-secondary: 210 40% 98%;    /* Off White #f8fafc */
+    
+    /* === Neutral Colors === */
+    --muted: 210 40% 96%;             /* Light Gray #f1f5f9 */
+    --muted-foreground: 215 16% 47%;  /* Medium Gray #64748b */
+    
+    /* === Border & Input === */
+    --border: 214 32% 91%;            /* Border Gray #e2e8f0 */
+    --input: 214 32% 91%;
+    --ring: 221 83% 53%;
+    
+    /* === Status Colors === */
+    --status-success: 142 76% 36%;    /* Green #16a34a */
+    --status-warning: 38 92% 50%;     /* Orange #f59e0b */
+    --status-error: 0 84% 60%;        /* Red #ef4444 */
+    --status-info: 204 94% 94%;       /* Light Blue #dbeafe */
+    
+    /* === Sidebar Theme === */
+    --sidebar-background: 222 47% 11%; /* Dark Navy #1e293b */
+    --sidebar-foreground: 213 27% 84%; /* Light Gray #cbd5e1 */
+    --sidebar-primary: 221 83% 53%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 215 28% 17%;     /* Darker Navy #334155 */
+    --sidebar-accent-foreground: 213 27% 84%;
+    --sidebar-border: 215 28% 17%;
+    --sidebar-ring: 221 83% 53%;
+    
+    /* === Extended Color Palette === */
+    --emerald: 160 84% 39%;           /* Emerald #10b981 */
+    --rose: 350 89% 60%;              /* Rose #f43f5e */
+    --amber: 45 93% 47%;              /* Amber #f59e0b */
+    --indigo: 239 84% 67%;            /* Indigo #6366f1 */
+    --purple: 262 83% 58%;            /* Purple #8b5cf6 */
+    --cyan: 188 94% 42.7%;            /* Cyan #06b6d4 */
+    --pink: 330 81% 60%;              /* Pink #ec4899 */
+    --orange: 25 95% 53%;             /* Orange #f97316 */
+    
+    /* === Typography Scale === */
+    --font-size-xs: 0.75rem;          /* 12px */
+    --font-size-sm: 0.875rem;         /* 14px */
+    --font-size-base: 1rem;           /* 16px */
+    --font-size-lg: 1.125rem;         /* 18px */
+    --font-size-xl: 1.25rem;          /* 20px */
+    --font-size-2xl: 1.5rem;          /* 24px */
+    --font-size-3xl: 1.875rem;        /* 30px */
+    --font-size-4xl: 2.25rem;         /* 36px */
+    --font-size-5xl: 3rem;            /* 48px */
+    
+    /* === Line Heights === */
+    --line-height-tight: 1.25;
+    --line-height-normal: 1.5;
+    --line-height-relaxed: 1.75;
+    
+    /* === Font Weights === */
+    --font-weight-light: 300;
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
+    
+    /* === Spacing Scale === */
+    --space-xs: 0.25rem;              /* 4px */
+    --space-sm: 0.5rem;               /* 8px */
+    --space-md: 1rem;                 /* 16px */
+    --space-lg: 1.5rem;               /* 24px */
+    --space-xl: 2rem;                 /* 32px */
+    --space-2xl: 3rem;                /* 48px */
+    --space-3xl: 4rem;                /* 64px */
+    
+    /* === Advanced Gradients === */
+    --gradient-primary: linear-gradient(135deg, hsl(221 83% 53%) 0%, hsl(221 83% 45%) 100%);
+    --gradient-success: linear-gradient(135deg, hsl(142 76% 36%) 0%, hsl(142 76% 30%) 100%);
+    --gradient-warning: linear-gradient(135deg, hsl(38 92% 50%) 0%, hsl(45 93% 47%) 100%);
+    --gradient-error: linear-gradient(135deg, hsl(0 84% 60%) 0%, hsl(0 84% 50%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%) 0%, hsl(210 40% 98%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(221 83% 53%) 0%, hsl(262 83% 58%) 50%, hsl(188 94% 42.7%) 100%);
+    --gradient-glass: linear-gradient(135deg, hsl(0 0% 100% / 0.8) 0%, hsl(210 40% 98% / 0.6) 100%);
+    
+    /* === Modern Shadows === */
+    --shadow-xs: 0 1px 2px 0 hsl(0 0% 0% / 0.05);
+    --shadow-sm: 0 1px 3px 0 hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.1), 0 2px 4px -2px hsl(0 0% 0% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.1), 0 4px 6px -4px hsl(0 0% 0% / 0.1);
+    --shadow-xl: 0 20px 25px -5px hsl(0 0% 0% / 0.1), 0 8px 10px -6px hsl(0 0% 0% / 0.1);
+    --shadow-2xl: 0 25px 50px -12px hsl(0 0% 0% / 0.25);
+    --shadow-glow: 0 0 20px hsl(221 83% 53% / 0.3);
+    --shadow-colored: 0 8px 32px hsl(221 83% 53% / 0.12);
+    
+    /* === Border Radius === */
+    --radius-xs: 0.125rem;            /* 2px */
+    --radius-sm: 0.25rem;             /* 4px */
+    --radius-md: 0.375rem;            /* 6px */
+    --radius-lg: 0.5rem;              /* 8px */
+    --radius-xl: 0.75rem;             /* 12px */
+    --radius-2xl: 1rem;               /* 16px */
+    --radius-3xl: 1.5rem;             /* 24px */
+    --radius-full: 9999px;
+    
+    /* === Transitions === */
+    --transition-fast: all 150ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-normal: all 250ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: all 350ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-spring: all 400ms cubic-bezier(0.34, 1.56, 0.64, 1);
+    --transition-bounce: all 600ms cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    
+    /* Base radius */
+    --radius: var(--radius-lg);
+    
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    
+    /* Destructive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 5.9% 10%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    font-variation-settings: normal;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--line-height-tight);
+    letter-spacing: -0.025em;
+  }
+  
+  code, pre {
+    font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+  }
+}
+
+@layer components {
+  /* Modern Status Badge Variants */
+  .status-success {
+    @apply bg-emerald-50 text-emerald-700 border-emerald-200 ring-1 ring-emerald-200/50;
+  }
+  
+  .status-warning {
+    @apply bg-amber-50 text-amber-700 border-amber-200 ring-1 ring-amber-200/50;
+  }
+  
+  .status-error {
+    @apply bg-red-50 text-red-700 border-red-200 ring-1 ring-red-200/50;
+  }
+  
+  .status-info {
+    @apply bg-blue-50 text-blue-700 border-blue-200 ring-1 ring-blue-200/50;
+  }
+  
+  .status-pending {
+    @apply bg-orange-50 text-orange-700 border-orange-200 ring-1 ring-orange-200/50;
+  }
+  
+  .status-draft {
+    @apply bg-gray-50 text-gray-700 border-gray-200 ring-1 ring-gray-200/50;
+  }
+
+  /* Modern Card Variants */
+  .card-modern {
+    @apply bg-card border border-border/50 rounded-xl shadow-sm hover:shadow-md transition-all duration-300;
+  }
+  
+  .card-gradient {
+    @apply bg-gradient-card border border-border/50 rounded-xl shadow-lg;
+  }
+  
+  .card-glass {
+    @apply bg-white/60 backdrop-blur-xl border border-white/20 rounded-xl shadow-xl;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-lg;
+  }
+
+  /* Button Variants */
+  .btn-gradient {
+    @apply bg-gradient-primary text-white shadow-colored hover:shadow-lg transition-all duration-300;
+  }
+  
+  .btn-modern {
+    @apply bg-white border-2 border-gray-200 text-gray-700 hover:border-primary hover:text-primary transition-all duration-200;
+  }
+
+  /* Enhanced Scrollbar */
+  .scrollbar-modern::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  
+  .scrollbar-modern::-webkit-scrollbar-track {
+    background: hsl(var(--muted));
+    border-radius: 9999px;
+  }
+  
+  .scrollbar-modern::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 9999px;
+    border: 2px solid hsl(var(--muted));
+  }
+  
+  .scrollbar-modern::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--muted-foreground) / 0.6);
+  }
+
+  /* Modern Input Styles */
+  .input-modern {
+    @apply bg-white border-2 border-gray-200 rounded-xl px-4 py-3 text-gray-700 placeholder-gray-400 focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all duration-200;
+  }
+
+  /* Typography Utilities */
+  .text-gradient {
+    @apply bg-gradient-hero bg-clip-text text-transparent;
+  }
+  
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Animation Classes */
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.5s ease-out forwards;
+  }
+  
+  .animate-scale-in {
+    animation: scaleIn 0.3s ease-out forwards;
+  }
+
+  /* Glassmorphism */
+  .glass-card {
+    @apply bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl shadow-2xl;
+  }
+  
+  .glass-sidebar {
+    @apply bg-gray-900/80 backdrop-blur-xl border-r border-white/10;
+  }
+}
+
+@layer utilities {
+  /* Custom Animations */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  @keyframes scaleIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+  }
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+  
+  @keyframes pulse-soft {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.8; }
+  }
+  
+  /* Gradient Text */
+  .gradient-text {
+    @apply bg-gradient-hero bg-clip-text text-transparent;
+  }
+  
+  /* Interactive Elements */
+  .interactive {
+    @apply transition-all duration-200 hover:scale-[1.02] active:scale-[0.98];
+  }
+  
+  /* Focus Styles */
+  .focus-modern {
+    @apply focus:outline-none focus:ring-4 focus:ring-primary/20 focus:border-primary;
+  }
+}
